@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/repo-logo.svg" alt="aml-acuity-ovxlib logo" width="100%">
+</p>
+
 
 ## aml-acuity-ovxlib
 * https://www.khadas.com/post/npu-toolkit-v6-4-0-10-for-vim3---vim3l-released
